@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<title>Lesson5 tailwindCSS</title>
+</head>
+
+<body>
+    <div class="container px-4 relative">
+        <div class="header flex justify-between items-center py-9">
+            <div class="logoGroup flex items-center gap-4 sm:order-1">
+                <img src="/Lesson5/Vector.png" alt="">
+                <h1 class="text-2xl font-black">Travlog</h1>
+            </div>
+            <div class="menuGroup relative inline-block text-left group sm:order-0 lg:hidden">
+                <!-- Trigger button -->
+                <button class="flex items-center p-2 rounded-lg hover:bg-gray-100">
+                    <img src="/Lesson5/Vector (1).png" alt="Menu" class="w-10 h-10" />
+                </button>
+
+                <!-- Dropdown menu -->
+                <div class="menu absolute right-0 sm:left-0 w-48 bg-white border border-gray-200 rounded-xl shadow-lg p-3 hidden group-hover:block">
+                    <!-- Menu items -->
+                    <div class="menuItems flex flex-col space-y-2">
+                        <a href="#" class="px-3 py-2 rounded-lg hover:bg-gray-100 text-gray-700 transition">Home</a>
+                        <a href="#" class="px-3 py-2 rounded-lg hover:bg-gray-100 text-gray-700 transition">Discover</a>
+                        <a href="#" class="px-3 py-2 rounded-lg hover:bg-gray-100 text-gray-700 transition">Special
+                            deals</a>
+                        <a href="#" class="px-3 py-2 rounded-lg hover:bg-gray-100 text-gray-700 transition">Contact</a>
+                    </div>
+
+                    <!-- Auth buttons -->
+                    <div class="auths border-t border-gray-200 mt-3 pt-3 flex gap-2 sm:hidden">
+                        <button
+                            class="flex-1 px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100 transition">
+                            Login
+                        </button>
+                        <button
+                            class="flex-1 px-3 py-2 rounded-lg text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 transition">
+                            Sign Up
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden sm:flex sm:order-2">
+                <button class="py-4 px-8 rounded-[100px] bg-[white] font-bold">Login</button>
+                <button class="py-4 px-8 rounded-[100px] bg-[#5D50C6] font-bold text-white hover:bg-[red]">Sign Up</button>
+            </div>
+            <div class="hidden lg:flex lg:order-1 gap-16 text-[#19182580]-500 font-700 ">
+                        <a href="#" class="px-3 py-2 rounded-lg hover:text-[#222831] hover:font-bold transition">Home</a>
+                        <a href="#" class="px-3 py-2 rounded-lg hover:text-[#222831] hover:font-bold transition">Discover</a>
+                        <a href="#" class="px-3 py-2 rounded-lg hover:text-[#222831] hover:font-bold transition">Special
+                            deals</a>
+                        <a href="#" class="px-3 py-2 rounded-lg [#222831] hover:font-bold transition">Contact</a>
+                    </div>
+        </div>
+        <div class="imgs absolute top-[182.5px] left-[47.57px] sm:scale-[150%] ">
+            <img src="/Lesson5/Rectangle 1.png" alt="" class="py-4 sm:pt-30 sm:translate-x-[50%]">
+            <img src="/Lesson5/Rectangle 2.png" alt="" class="sm:translate-x-[50%]">
+            <img src="/Lesson5/Rectangle 3.png" alt="" class="absolute translate-x-[110%] -translate-y-[125%] sm:translate-x-[160%]">
+            <img src="/Lesson5/Frame 16.png" alt="" class="absolute -translate-y-[185px] -translate-x-[30px] sm:translate-x-[60%]">
+            <img src="/Lesson5/Frame 17.png" alt="" class="absolute -translate-y-[32px] translate-x-[180px] sm:translate-x-[260px]" >
+            <img src="/Lesson5/Frame 18.png" alt="" class="absolute -translate-y-[100px] translate-x-[230px] sm:translate-x-[300px]">
+        </div>
+
+        <div class="content absolute top-[580px] sm:hidden">
+            <div class="subject flex justify-center gap-2 sm:text-center">
+                <p class="text-[#F85E9F]">Explore the world!</p>
+                <img src="/Lesson5/work 1.png" alt="">
+            </div>
+            <h1 class="text-[40px] font-bold text-center leading-[120%] my-6" >Travel <span class="text-[#F85E9F]">top<br>destination</span> of the<br>world</h1>
+            <p class="text-center text-[16px] text-[#19182580]-400 opacity-[50%] leading-[160%]">We always make our customer happy by providing<br>as many choices as possible</p>
+            <div class="authes my-6">
+                <button class="w-[398px] h-[65px] bg-[#5D50C6] text-[white] text-[14px] font-bold rounded-[100px] border ">Get Started</button>
+                <div class="w-[398px] h-[65px] flex justify-center items-center">
+                    <img src="/Lesson5/play-circle.5 1.png">
+                    <button>Watch Demo</button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden sm:block absolute top-[800px] left-[100px] ">
+            <div class="subject flex justify-center gap-2 ">
+                <p class="text-[#F85E9F]">Explore the world!</p>
+                <img src="/Lesson5/work 1.png" alt="">
+            </div>
+            <h1 class="text-[52px] font-bold text-center leading-[120%] my-8 " >Travel <span class="text-[#F85E9F]">top destination</span> <br>of the world</h1>
+            <p class="text-center text-[16px] text-[#19182580]-400 opacity-[50%] leading-[160%]">We always make our customer happy by providing<br>as many choices as possible</p>
+            <div class="authes my-8 flex justify-center items-center gap-2">
+                <button class="w-[141px] h-[49px] bg-[#5D50C6] text-[white] text-[14px] font-bold rounded-[100px] border ">Get Started</button>
+                <div class="w-[141px] h-[49px] flex justify-center items-center">
+                    <img src="/Lesson5/play-circle.5 1.png">
+                    <button>Watch Demo</button>
+                </div>
+            </div>
+        </div>
+</body>
+
+</html>

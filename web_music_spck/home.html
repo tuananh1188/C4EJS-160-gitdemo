@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Home</title>
+</head>
+
+<body>
+    <div class="container w-[100vh] h-[3810px] m-auto flex ">
+        <div class="menu_bar_fixed w-[271px] h-[3810px] pl-6 bg-[#0E1920]">
+            <h1 class="bg-gradient-to-r from-pink-600 to-indigo-400 inline-block text-transparent bg-clip-text text-[40px] font-extrabold pt-10 font-[Vazirmatn]">Melodies</h1>
+            <div class="menu mt-10 flex flex-col gap-5 justify-center">
+                <p class="text-[#EE10B0] text-[20px] opacity-[60%] ">Menu</p>
+                <div
+                    class="home flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/Group.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Home</a>
+                </div>
+                <div
+                    class="discover flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/material-symbols-light_explore-outline.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Discover</a>
+                </div>
+                <div
+                    class="albums flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/material-symbols-light_album-outline.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Albums</a>
+                </div>
+                <div
+                    class="artists flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/healthicons_ui-user-profile-outline.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Artists</a>
+                </div>
+            </div>
+            <div class="library mt-8 flex flex-col gap-5 justify-center">
+                <p class="text-[#EE10B0] text-[20px] opacity-[60%]">Library</p>
+                <div
+                    class="recently_added flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/fluent-mdl2_recent.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Recently added</a>
+                </div>
+                <div
+                    class="most_played flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/arcticons_niagara-launcher-recently-installed.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Most_played</a>
+                </div>
+            </div>
+            <div class="playlist_favorite mt-8 flex flex-col gap-5 justify-center">
+                <p class="text-[#EE10B0] text-[20px] opacity-[60%]">Playlist and favorite</p>
+                <div
+                    class="your_favorites flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/ph_heart-light.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Your favorites</a>
+                </div>
+                <div
+                    class="your_playlist flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/ph_playlist.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Your playlist</a>
+                </div>
+                <div
+                    class="add_playlist flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/subway_add-playlist.png">
+                    <a href="#" class="text-[#0E9EEF] text-[24px] font-semibold">Add playlist</a>
+                </div>
+            </div>
+
+            <div class="general mt-8 flex flex-col gap-5 justify-center">
+                <p class="text-[#EE10B0] text-[20px] opacity-[60%]">General</p>
+                <div
+                    class="setting flex justify-start items-center gap-2 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/Vector.png">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Setting</a>
+                </div>
+                <div
+                    class="logout flex justify-start items-center gap-2 -ml-1 pl-1 w-[226px] h-[42px] rounded-[9px] hover:bg-[#EE10B0] transition">
+                    <img src="./img_web/line-md_log-out.png">
+                    <a href="#" class="text-[#EE10B0] text-[24px] font-semibold">Logout</a>
+                </div>
+            </div>
+        </div>
+        <div class="content-scrolls w-[1169px] pl-5 pr-15 bg-[#543051]">
+            <div class="group-menu-header flex justify-between items-center mt-13 relative">
+                <div
+                    class="input-search w-[359px] h-[38px] bg-[#656565] rounded-[10px] flex justify-start items-center gap-3 pl-3 ">
+                    <img src="./img_web/Vector-search.png">
+                    <input class="text-[16px] opacity-[60%] text-[#FFFFFF] w-[100%]"
+                        placeholder="Search For Musics, Artists, Albumes ...">
+                </div>
+
+                <div class="menu-header w-[341px] h-[38px] flex justify-between items-center absolute left-[400px] ">
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">About</a>
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Content</a>
+                    <a href="#" class="text-[#FFFFFF] text-[24px] font-semibold">Premium</a>
+                </div>
+                <div class="auths flex gap-4 absolute right-[40px]">
+                    <div class="btn-login">
+                        <button class="w-[119px] h-[38px] bg-[#1E1E1E] rounded-[10px] text-[20px] font-semibold text-[#EE10B0]">Login</button>
+                    </div>
+                    <div class="btn-signup">
+                        <button class="w-[119px] h-[38px] bg-[#EE10B0] rounded-[10px] border-[#FFFFFF] border-[0.65px] text-[20px] font-semibold">Sign Up</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero_section flex justify-center items-center mt-13">
+                <div>
+                    <img src="./img_web/Group 13.png">
+                </div>
+                <div class="relative">
+                    <img src="./img_web/69824 1.png">
+                    <div class="content_single w-[283px] h-[188px] absolute top-[30px] left-[20px]">
+                        <h1 class="text-[32px] text-[#FFFFFF] font-bold">Billie eilish</h1>
+                        <p class="text-[16px] text-[#FFFFFF] mt-4">You can have easy access to every<br> song of billie eilish by just clicking on <br> the <span class="text-[#EE10B0]">Listen now</span> botton. You can also <br> <span class="text-[#0E9EEF]">follow</span> him too for suppurting him and <br> keeping it up with what he does.</p>
+                    </div>
+                    <div class="btn1 absolute bottom-[60px] left-[20px]">
+                        <button class="w-[127px] h-[41px] rounded-[10px] border-[3px] border-[#EE10B0] text-[#EE10B0]">Listen Now</button>
+                        <button class="w-[127px] h-[41px] rounded-[10px] border-[3px] border-[#0E9EEF] text-[#0E9EEF] ml-2">Follow</button>
+                    </div>
+                    <img src="./img_web/Group 31.png" class="absolute bottom-[25px] left-[420px]">
+                </div>
+                <div>
+                    <img src="./img_web/Group 12.png">
+                </div>
+            </div>
+            <div class="weekly-top-songs w-[1061px] h-[291px]">
+                <h1 class="text-[32px] font-bold text-[#FFFFFF] my-6">Weekly Top <span class="text-[#EE10B0]">Songs</span></h1>
+                <div class="songs flex justify-center gap-5 items-center">
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 17.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">Whatever It Takes</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">Imagne Dragons</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 19.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">Skyfall</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">Adele</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 21.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">Superman</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">Eminiem</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 23.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">Softcore</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">The neighberhood</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 25.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">The Lonliest</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">Måneskin</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="view-all w-[83px] h-[94px] mt-15 flex flex-col items-center">
+                        <img src="./img_web/Group 21.png">
+                        <p>View All</p>
+                    </div>
+                </div>
+            </div>
+            <div class="new-release-songs w-[1061px] h-[291px]">
+                <h1 class="text-[32px] font-bold text-[#FFFFFF] my-6">New Release <span class="text-[#EE10B0]">Songs</span></h1>
+                <div class="songs flex justify-center gap-5 items-center">
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 17.1.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">Time</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">Luciano</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 19.1.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">112</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">jazzek</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 21.1.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">We don’t care</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">Kyanu & Dj Gullum</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 23.1.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">Who I Am</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">Alan Walker &  Elias</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="song1 w-[180px] h-[220px] bg-[#1F1F1F] rounded-[10px] py-3">
+                        <img src="./img_web/Rectangle 25.1.png" class="m-auto">
+                        <p class="text-[16px] text-[#FFFFFF] ml-3 mt-2">Baixo</p>
+                        <div class="name-single flex justify-between items-center">
+                            <p class="text-[12px] text-[#FFFFFF] opacity-[80%] ml-3">XXAnteria</p>
+                            <img src="./img_web/mdi_music.png" class="mr-3">
+                        </div>
+                    </div>
+                    <div class="view-all w-[83px] h-[94px] mt-15 flex flex-col items-center">
+                        <img src="./img_web/Group 21.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">View All</p>
+                    </div>
+                </div>
+            </div>
+            <div class="treding-songs w-[1061px] h-[663px] text-center my-6">
+                <h1 class="text-[32px] font-bold text-[#FFFFFF] text-left">Trending <span class="text-[#EE10B0]">Songs</span></h1>
+                <table class="w-[1061px] text-center border-separate border-spacing-y-3 ">
+                    <tr>
+                        <th></th>
+                        <th></th>
+                        <th class="text-[20px] text-[#FFFFFF]">Relase Date</th>
+                        <th class="text-[20px] text-[#FFFFFF]">album</th>
+                        <th class="text-[20px] text-[#FFFFFF]">Time</th>
+                    </tr>
+                    <tr class="h-[60px]">
+                        <td class="text-[24px] text-[#FFFFFF] font-semibold pr-2">#1</td>
+                        <td class="bg-[#1E1E1E] rounded-s-[5px]">
+                            <div class="flex justify-start items-center gap-3">
+                                <img src="./img_web/The_Neighbourhood_-_The_Neighbourhood 1.png">
+                                <div class="ml-3 flex flex-col items-center items-start"> 
+                                    <h1 class="text-[20px] text-[#FFFFFF] font-semibold ">Sorfcore</h1>
+                                    <p class="text-[12px] text-[#FFFFFF]">The neighberhood</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Nov 4, 2023</td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Hard to Imagine the Neighbourhood Ever Changing</td>
+                        <td class="bg-[#1E1E1E] rounded-e-[5px]">
+                            <div class="flex justify-center items-center gap-2">
+                                <img src="./img_web/ph_heart-light1.png">
+                                <p class="text-[16px] text-[#FFFFFF]">3:26</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="h-[60px]">
+                        <td class="text-[24px] text-[#FFFFFF] font-semibold pr-2">#2</td>
+                        <td class="bg-[#1E1E1E] rounded-s-[5px]">
+                            <div class="flex justify-start items-center gap-3">
+                                <img src="./img_web/The_Neighbourhood_-_The_Neighbourhood 2.png">
+                                <div class="ml-3 flex flex-col items-center items-start"> 
+                                    <h1 class="text-[20px] text-[#FFFFFF] font-semibold ">Skyfall Beats</h1>
+                                    <p class="text-[12px] text-[#FFFFFF] ">nightmares</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Oct 26, 2023</td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">nightmares</td>
+                        <td class="bg-[#1E1E1E] rounded-e-[5px]">
+                            <div class="flex justify-center items-center gap-2">
+                                <img src="./img_web/ph_heart-light1.png">
+                                <p class="text-[16px] text-[#FFFFFF]">2:45</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="h-[60px]">
+                        <td class="text-[24px] text-[#FFFFFF] font-semibold pr-2">#3</td>
+                        <td class="bg-[#1E1E1E] rounded-s-[5px]">
+                            <div class="flex justify-start items-center gap-3">
+                                <img src="./img_web/The_Neighbourhood_-_The_Neighbourhood 3.png">
+                                <div class="ml-3 flex flex-col items-center items-start"> 
+                                    <h1 class="text-[20px] text-[#FFFFFF] font-semibold">Greedy</h1>
+                                    <p class="text-[12px] text-[#FFFFFF]">tate mcrae</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Dec 30, 2023</td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Greedy</td>
+                        <td class="bg-[#1E1E1E] rounded-e-[5px]">
+                            <div class="flex justify-center items-center gap-2">
+                                <img src="./img_web/ph_heart-light1.png">
+                                <p class="text-[16px] text-[#FFFFFF]">2:11</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="h-[60px]">
+                        <td class="text-[24px] text-[#FFFFFF] font-semibold pr-2">#4</td>
+                        <td class="bg-[#1E1E1E] rounded-s-[5px]">
+                            <div class="flex justify-start items-center gap-3 rounded-s-[5px]">
+                                <img src="./img_web/The_Neighbourhood_-_The_Neighbourhood 4.png">
+                                <div class="ml-3 flex flex-col items-center items-start"> 
+                                    <h1 class="text-[20px] text-[#FFFFFF] font-semibold">Lovin On me</h1>
+                                    <p class="text-[12px] text-[#FFFFFF]"> jack harlow</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Dec 30, 2023</td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Lovin On me</td>
+                        <td class="bg-[#1E1E1E] rounded-e-[5px]">
+                            <div class="flex justify-center items-center gap-2">
+                                <img src="./img_web/ph_heart-light1.png">
+                                <p class="text-[16px] text-[#FFFFFF]">2:18</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="h-[60px]">
+                        <td class="text-[24px] text-[#FFFFFF] font-semibold pr-2">#5</td>
+                        <td class="bg-[#1E1E1E] rounded-s-[5px]">
+                            <div class="flex justify-start items-center gap-3">
+                                <img src="./img_web/The_Neighbourhood_-_The_Neighbourhood 8.png">
+                                <div class="ml-3 flex flex-col items-center items-start"> 
+                                    <h1 class="text-[20px] text-[#FFFFFF] font-semibold">pain the town red</h1>
+                                    <p class="text-[12px] text-[#FFFFFF]">Doja Cat</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Dec 29, 2023</td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Paint The Town Red</td>
+                        <td class="bg-[#1E1E1E] rounded-e-[5px]">
+                            <div class="flex justify-center items-center gap-2">
+                                <img src="./img_web/ph_heart-light1.png">
+                                <p class="text-[16px] text-[#FFFFFF]">3:51</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="h-[60px]">
+                        <td class="text-[24px] text-[#FFFFFF] font-semibold pr-2">#6</td>
+                        <td class="bg-[#1E1E1E] rounded-s-[5px]">
+                            <div class="flex justify-start items-center gap-3">
+                                <img src="./img_web/The_Neighbourhood_-_The_Neighbourhood 6.png">
+                                <div class="ml-3 flex flex-col items-center items-start"> 
+                                    <h1 class="text-[20px] text-[#FFFFFF] font-semibold">Dancin On Night</h1>
+                                    <p class="text-[12px] text-[#FFFFFF]">Dualipa</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">may 27, 2023</td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Dance The Night(From Barbie Movie)</td>
+                        <td class="bg-[#1E1E1E] rounded-e-[5px]">
+                            <div class="flex justify-center items-center gap-2">
+                                <img src="./img_web/ph_heart-light1.png">
+                                <p class="text-[16px] text-[#FFFFFF]">2:56</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="h-[60px]">
+                        <td class="text-[24px] text-[#FFFFFF] font-semibold pr-2 ">#7</td>
+                        <td class="bg-[#1E1E1E] rounded-s-[5px]">
+                            <div class="flex justify-start items-center gap-3">
+                                <img src="./img_web/The_Neighbourhood_-_The_Neighbourhood 7.png">
+                                <div class="ml-3 flex flex-col items-center items-start"> 
+                                    <h1 class="text-[20px] text-[#FFFFFF] font-semibold">Water</h1>
+                                    <p class="text-[12px] text-[#FFFFFF]">Tyla</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Dec 10, 2023</td>
+                        <td class="bg-[#1E1E1E] text-[16px] text-[#FFFFFF]">Water</td>
+                        <td class="bg-[#1E1E1E] rounded-e-[5px]">
+                            <div class="flex justify-center items-center gap-2">
+                                <img src="./img_web/ph_heart-light1.png">
+                                <p class="text-[16px] text-[#FFFFFF]">3:20</p>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+                <button class="w-[216px] h-[63px] bg-[#1E1E1E] text-[24px] text-[#FFFFFF] rounded-[5px] ">+ View All</button>
+            </div>
+            <div class="popular-artists mt-15">
+                <h1 class="text-[32px] font-bold text-[#FFFFFF] text-left">Popular <span class="text-[#EE10B0]">Artists</span></h1>
+                <div class="artists flex justify-center items-center gap-7 mt-8 ml-8 ">
+                    <div class="flex flex-col justify-center items-center gap-2">
+                        <img src="./img_web/69824 2.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">Eminiem</p>
+                    </div>
+                    <div class="flex flex-col justify-center items-center gap-2">
+                        <img src="./img_web/69824 3.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">Imagne Dragons</p>
+                    </div>
+                    <div class="flex flex-col justify-center items-center gap-2">
+                        <img src="./img_web/69824 4.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">Adele</p>
+                    </div>
+                    <div class="flex flex-col justify-center items-center gap-2">
+                        <img src="./img_web/69824 5.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">Lana Del Ray</p>
+                    </div>
+                    <div class="flex flex-col justify-center items-center gap-2">
+                        <img src="./img_web/69824 6.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">Harry Styles</p>
+                    </div>
+                    <div class="flex flex-col justify-center items-center gap-2">
+                        <img src="./img_web/69824 7.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">Billie Eilish/p>
+                    </div>
+                    <div class="view-all w-[83px] h-[94px] mt-15 flex flex-col items-center">
+                        <img src="./img_web/Group 21.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">View All</p>
+                    </div> 
+                </div>
+            </div>
+            <div class="music-video my-10 ">
+                <h1 class="text-[32px] font-bold text-[#FFFFFF] text-left">Music <span class="text-[#EE10B0]">Video</span></h1>
+                <div class="flex justify-center items-center gap-8">
+                    <div class="w-[300px] h-[236px] mt-10 bg-[#1F1F1F] rounded-[5px]">
+                        <img src="./img_web/Rectangle 35.png">
+                        <p class="text-[24px] text-[#FFFFFF] font-semibold ml-3">Gossip</p>
+                        <div class="flex justify-between items-center text-[12px] text-[#FFFFFF] mt-1 ">
+                            <p class="ml-3" >Måneskin</p>
+                            <p class="mr-3">231K views</p>
+                        </div>
+                    </div>
+                    <div class="w-[300px] h-[236px] mt-10 bg-[#1F1F1F] rounded-[5px]">
+                        <img src="./img_web/Rectangle 35 (1).png">
+                        <p class="text-[24px] text-[#FFFFFF] font-semibold ml-3">Shape Of You</p>
+                        <div class="flex justify-between items-center text-[12px] text-[#FFFFFF] mt-1 ">
+                            <p class="ml-3" >Ed Sheeran</p>
+                            <p class="mr-3">5M views</p>
+                        </div>
+                    </div>
+                    <div class="w-[300px] h-[236px] mt-10 bg-[#1F1F1F] rounded-[5px]">
+                        <img src="./img_web/Rectangle 35 (2).png">
+                        <p class="text-[24px] text-[#FFFFFF] font-semibold ml-3">Someone Like You</p>
+                        <div class="flex justify-between items-center text-[12px] text-[#FFFFFF] mt-1 ">
+                            <p class="ml-3" >Adele</p>
+                            <p class="mr-3">3M views</p>
+                        </div>
+                    </div>
+                    <div class="view-all w-[83px] h-[94px] mt-15 flex flex-col items-center">
+                        <img src="./img_web/Group 21.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">View All</p>
+                    </div> 
+                </div>
+            </div>
+            <div class="top-albums">
+                <h1 class="text-[32px] font-bold text-[#FFFFFF] text-left">Top <span class="text-[#0E9EEF]">Album</span></h1>
+                <div class="flex justify-center items-center gap-5">
+                    <div class="w-[180px] h-[246px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17.10.png">
+                        <p class="text-[16px] text-[#FFFFFF] ml-1 mt-3">Adele 21</p>
+                        <div class="flex justify-between items-center mt-4">
+                            <p class="ml-2 text-[12px] text-[#FFFFFF]" >Adele</p>
+                            <img src="./img_web/material-symbols-light_album-outline.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[246px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (1).png">
+                        <p class="text-[16px] text-[#FFFFFF] ml-1 mt-1">Beauty Behind the<br> Madnesse 21</p>
+                        <div class="flex justify-between items-center  ">
+                            <p class="ml-2 text-[12px] text-[#FFFFFF]" >The Weekend</p>
+                            <img src="./img_web/material-symbols-light_album-outline.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[246px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (2).png">
+                        <p class="text-[16px] text-[#FFFFFF] ml-1 mt-3">Scorpion</p>
+                        <div class="flex justify-between items-center mt-4  ">
+                            <p class="ml-2 text-[12px] text-[#FFFFFF]" >Drake</p>
+                            <img src="./img_web/material-symbols-light_album-outline.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[246px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (3).png">
+                        <p class="text-[16px] text-[#FFFFFF] ml-1 mt-3">Harry's House</p>
+                        <div class="flex justify-between items-center mt-4  ">
+                            <p class="ml-2 text-[12px] text-[#FFFFFF]" >Harry Styles</p>
+                            <img src="./img_web/material-symbols-light_album-outline.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[246px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (4).png">
+                        <p class="text-[16px] text-[#FFFFFF] ml-1 mt-3">Born To Die</p>
+                        <div class="flex justify-between items-center mt-3  ">
+                            <p class="ml-2 text-[12px] text-[#FFFFFF]" >Lana Del Ray</p>
+                            <img src="./img_web/material-symbols-light_album-outline.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="view-all w-[83px] h-[94px] mt-15 flex flex-col items-center">
+                        <img src="./img_web/Group 21.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">View All</p>
+                    </div> 
+                </div>
+            </div>
+            <div class="mood-playlists my-10">
+                <h1 class="text-[32px] font-bold text-[#FFFFFF] text-left ">Mood <span class="text-[#EE10B0]">Playlists</span></h1>
+                <div class="flex justify-center items-center gap-5">
+                    <div class="w-[180px] h-[217px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17.2.png">
+                        <div class="flex justify-between items-center mt-2">
+                            <p class="ml-2 text-[16px] text-[#FFFFFF]" >Sad Playlist</p>
+                            <img src="./img_web/ph_playlist.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[217px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (1).1.png">
+                        <div class="flex justify-between items-center mt-2">
+                            <p class="ml-2 text-[16px] text-[#FFFFFF]" >Chill Playlist</p>
+                            <img src="./img_web/ph_playlist.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[217px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (2).1.png">
+                        <div class="flex justify-between items-center mt-2">
+                            <p class="ml-2 text-[16px] text-[#FFFFFF]" >Workout Songs</p>
+                            <img src="./img_web/ph_playlist.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[217px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (3).1.png">
+                        <div class="flex justify-between items-center mt-2">
+                            <p class="ml-2 text-[16px] text-[#FFFFFF]" >Love Playlist</p>
+                            <img src="./img_web/ph_playlist.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="w-[180px] h-[217px] mt-10 bg-[#1F1F1F] rounded-[10px]">
+                        <img src="./img_web/Rectangle 17 (4).1.png">
+                        <div class="flex justify-between items-center mt-2">
+                            <p class="ml-2 text-[16px] text-[#FFFFFF]" >Happy Songs</p>
+                            <img src="./img_web/ph_playlist.1.png" class="mr-2">
+                        </div>
+                    </div>
+                    <div class="view-all w-[83px] h-[94px] mt-15 flex flex-col items-center">
+                        <img src="./img_web/Group 21.png">
+                        <p class="text-[20px] text-[#FFFFFF] font-semibold">View All</p>
+                    </div> 
+                </div>
+            </div>
+            <div class="join-our-platform">
+                <h1 class="text-[40px] text-[#FFFFFF] font-bold">Join Our Platform</h1>
+                <div class="flex justify-between items-center">
+                    <p class="text-[20px] ml-3 text-[#FFFFFF]">You can be one of the <span class="text-[#EE10B0]">members </span> of our platform by just adding<br> some necessarily information. if you already have an account on<br> our website, you can just hit the <span class="text-[#0E9EEF]">Login button</span> .</p>
+                    <div class="btn-auths mr-10 ">
+                        <button class="w-[188px] h-[52.2px] mr-5 rounded-[10px] border-[0.65px] border-[#FFFFFF] bg-[#EE10B0] text-[24px] text-[#1E1E1E] font-semibold">Sign Up</button>
+                        <button class="w-[188px] h-[52.2px] rounded-[10px] border-[0.65px] border-[#FFFFFF] bg-[#1E1E1E] text-[24px] text-[#EE10B0] font-semibold">Login</button>
+                    </div>
+                </div> 
+            </div>
+            <div class="footer mt-30 flex justify-between">
+                <div class="w-[349px] h-[273px]">
+                    <h1 class="text-[40px] font-bold text-[#FFFFFF]">About</h1>
+                    <p class="text-[20px] text-[#FFFFFF] font-semibold  opacity-[90%]">Melodies is a website that has been<br> created for over <span class="text-[#EE10B0]">5 year’s </span>now and it is<br> one of the most famous music player<br> website’s in the world. in this website<br> you can listen and download songs for free. also of you want no limitation you can buy our<span class="text-[#0E9EEF]">premium pass’s</span>.</p>
+                </div>
+                <div class="flex justify-center  gap-6">
+                    <div class="flex flex-col items-center gap-2">
+                        <h1 class="text-[36px] text-[#FFFFFF] font-bold  ">Melodi</h1>
+                        <div class="w-[130.5px] border-[3px] border-[#FFFFFF]"></div>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Songs</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Radio</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Podcast</a>
+                    </div>
+                    <div class="flex flex-col items-center gap-2">
+                        <h1 class="text-[36px] text-[#FFFFFF] font-bold">Access</h1>
+                        <div class="w-[130.5px] border-[3px] border-[#FFFFFF]"></div>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Explor</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Artists</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Playlists</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Albums</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Trending</a>
+                    </div>
+                    <div class="flex flex-col items-center gap-2">
+                        <h1 class="text-[36px] text-[#FFFFFF] font-bold">Contact</h1>
+                        <div class="w-[187px] border-[3px] border-[#FFFFFF]"></div>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">About</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Policy</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Social Media</a>
+                        <a href="" class="text-[24px] text-[#FFFFFF]">Soppurt</a>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-between items-center">
+                    <h1 class="text-[40px] font-extrabold text-[#FFFFFF] bg-gradient-to-r from-pink-600 to-indigo-400 inline-block text-transparent bg-clip-text font-[Vazirmatn]">Melodies</h1>
+                    <div class="flex justify-center gap-5 mb-10">
+                        <img src="./img_web/Vector.fb.png">
+                        <img src="./img_web/lucide_instagram.png">
+                        <img src="./img_web/streamline_computer-logo-twitter-media-twitter-social.png">
+                        <img src="./img_web/fluent_call-28-regular.png">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

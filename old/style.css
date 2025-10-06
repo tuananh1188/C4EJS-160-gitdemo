@@ -1,0 +1,17 @@
+.item1{
+  font-size: larger;
+  color: blueviolet;
+  text-align: center;
+  text-decoration: underline
+}
+
+#item2{
+  border-radius: 2px;
+  text-align: left;
+  opacity: 5;
+  box-shadow: 10px 15px;
+}
+
+
+
+

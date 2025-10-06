@@ -1,0 +1,109 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgb(189, 193, 197);
+}
+.bgWhite{
+    margin-left: 22%;
+    margin-top: 30px;
+    width: 1440px;
+    height: 1024px;
+    background-color: #FFFFFF;
+    position: relative;
+}
+.bgWhite>.txt1{
+    width: 434px;
+    height: 104px;
+    color: #252525CC;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    position: absolute;
+    left: 64px;
+    Top: 99px;
+}
+.bgWhite>.txt1>h4{
+    font-weight: 700;
+    color:#25252573 ;
+}
+.bgWhite>.txt2{
+    width: 434px;
+    height: 104px;
+    color: #252525CC;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    position: absolute;
+    left: 942px;
+    Top: 812px;
+}
+.bgWhite>.txt2>h4{
+    font-weight: 700;
+    color:#25252573 ;
+}
+.bgWhite>.txt{
+    text-align: center;
+    width: 637px;
+    height: 692px;
+    position: absolute;
+    top:200px;
+    left:401px;
+}
+.bgWhite>.txt>h4{
+    color: #252525;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 112px;
+    font-weight: 400;
+    line-height: 120px;
+    letter-spacing: 0%;
+}
+.bgWhite>.txt>p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #252525CC;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 400;
+    margin-top: 50px;
+}
+.bgWhite>.txt>.btn{
+    background-color:#252525 ;
+    width: 182px;
+    height: 66px;
+    border-radius: 36px;
+    margin-top: 50px;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+.bgWhite>.imgStar2{
+    position: absolute;
+    top: 237px;
+    left: 311px;
+}
+.bgWhite>.imgStar1{
+    position: absolute;
+    top: 535px;
+    left: 934px;
+}
+.bgWhite>.imgBottom{
+    position: absolute;
+    top: 423px;
+    left: 64px;
+}
+.bgWhite>.imgTop{
+    position: absolute;
+    top:64px;
+    left: 964px;
+}
+.bgWhite>.imgExplosion{
+    position: absolute;
+    top: 220px;
+    left: 83.88px;
+}
+.bgWhite>.imgParty{
+    position: absolute;
+    top: 647px;
+    left: 1135px;
+}

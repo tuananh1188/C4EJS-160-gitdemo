@@ -1,0 +1,44 @@
+CSS
+C1: Inline CSS (viet trong the mo)
+C2: internal CSS (viet ngay trong file html )
+C3: external CSS (import vào file HTML)
+
+Thường viết theo C1 và C3 chủ yêu nên viết theo C3
+
+1.color:
+thay đổi màu sắc chữ 
+
+2.text-aline:
+căn chữ theo lề 
+
+3.display: flex
+sắp xếp theo thứ tự chèn lần lượt
+
+4.opacity
+làm mờ phần tử
+
+5.border-radius
+bo viền phần tử 
+
+6.text-decoration
+trang trí kiểu chữ 
+
+7.font-size
+chỉnh phông chữ
+
+8.display: grid
+sắp xếp phần tử theo dạng lưới
+
+9.box-shadow
+đổ bóng phần tử
+
+10.background-color 
+thay đổi màu nền
+
+11. cursion
+con chỏ chỉ đến phần tử
+
+12. border-color
+màu viền
+
+13. 
