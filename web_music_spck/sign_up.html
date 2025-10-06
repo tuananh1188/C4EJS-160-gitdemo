@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Melodies</title>
+
+    <!-- Load the Vazirmatn font from Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS browser script -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        /* Custom arbitrary color for main background based on your original code */
+        .bg-custom-dark {
+            background-color: #412C3A;
+        }
+
+        /* Ensure the custom font is used */
+        .font-vazirmatn {
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        /* Custom placeholder color */
+        input::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Main container: full screen, dark background, centered content, and allows scrolling if needed -->
+    <div class="min-h-screen bg-custom-dark flex flex-col items-center py-10 md:py-20 overflow-auto">
+
+        <!-- Logo Section -->
+        <div class="logo flex flex-col items-center mb-8 md:mb-12 px-4">
+            <!-- Placeholder for logo image. Always include alt text. -->
+            <img src="./img_web/logo-no-background 1.png" width="200" alt="Melodies Logo" class="sm:w-64 lg:w-72 mb-4">
+            
+            <!-- Gradient text with responsive sizing -->
+            <h1
+                class="bg-gradient-to-r from-pink-600 to-indigo-400 inline-block text-transparent bg-clip-text 
+                       text-5xl sm:text-7xl lg:text-[100px] font-extrabold font-vazirmatn">
+                Melodies
+            </h1>
+        </div>
+
+        <!-- Registration Card Container -->
+        <div class="w-full max-w-xl mx-4">
+            <div
+                class="flex flex-col items-center 
+                       p-8 sm:p-12 md:p-16 
+                       bg-white/10 backdrop-blur-md shadow-2xl rounded-[50px] border border-white/20 ">
+
+                <h2 class="text-white text-4xl sm:text-5xl lg:text-7xl xl:text-[80px] text-center mb-10 font-bold whitespace-nowrap">
+                    Create Account
+                </h2>
+
+                <form id="registrationForm" class="w-full space-y-6">
+
+                    <!-- Input Fields Wrapper with consistent spacing -->
+                    <div class="space-y-6 md:space-y-8 w-full">
+
+                        <!-- Name Input -->
+                        <div class="relative h-24">
+                            <!-- Accessibility label -->
+                            <label for="input-name" class="sr-only">Name</label>
+                            <input type="text" id="input-name" placeholder="Name"
+                                class="w-full h-[70px] sm:h-[90px] text-2xl sm:text-3xl text-white bg-[#612C4F] rounded-[50px] px-8 placeholder-white/70 
+                                       focus:outline-none focus:ring-4 focus:ring-pink-500 transition duration-200"
+                                required>
+                            <!-- Error message area (moved slightly for better visibility) -->
+                            <em id="error-name" class="text-red-400 text-sm sm:text-base absolute bottom-1 left-8 block"></em>
+                        </div>
+
+                        <!-- Email Input -->
+                        <div class="relative h-24">
+                            <label for="input-email" class="sr-only">E-mail</label>
+                            <input type="email" id="input-email" placeholder="E-mail"
+                                class="w-full h-[70px] sm:h-[90px] text-2xl sm:text-3xl text-white bg-[#612C4F] rounded-[50px] px-8 placeholder-white/70 
+                                       focus:outline-none focus:ring-4 focus:ring-pink-500 transition duration-200"
+                                required>
+                            <em id="error-email" class="text-red-400 text-sm sm:text-base absolute bottom-1 left-8 block"></em>
+                        </div>
+
+                        <!-- Password Input -->
+                        <div class="relative h-24">
+                            <label for="input-password" class="sr-only">Password</label>
+                            <input type="password" id="input-password" placeholder="Password"
+                                class="w-full h-[70px] sm:h-[90px] text-2xl sm:text-3xl text-white bg-[#612C4F] rounded-[50px] px-8 placeholder-white/70 
+                                       focus:outline-none focus:ring-4 focus:ring-pink-500 transition duration-200"
+                                required>
+                            <em id="error-password" class="text-red-400 text-sm sm:text-base absolute bottom-1 left-8 block"></em>
+                        </div>
+
+                        <!-- Phone Number Input -->
+                        <div class="relative h-24">
+                            <label for="input-phonenumber" class="sr-only">Phone Number</label>
+                            <input type="text" id="input-phonenumber" placeholder="Phone Number"
+                                class="w-full h-[70px] sm:h-[90px] text-2xl sm:text-3xl text-white bg-[#612C4F] rounded-[50px] px-8 placeholder-white/70 
+                                       focus:outline-none focus:ring-4 focus:ring-pink-500 transition duration-200">
+                            <em id="error-phonenumber" class="text-red-400 text-sm sm:text-base absolute bottom-1 left-8 block"></em>
+                        </div>
+                    </div>
+
+                    <!-- Create Account Button -->
+                    <div class="pt-8 w-full text-center">
+                        <button id="btn-create" type="button" onclick="validate_data()"
+                            class="w-full md:w-auto px-12 py-4 bg-[#EE10B0] rounded-[50px] text-xl sm:text-3xl text-white font-bold shadow-xl 
+                                   hover:bg-pink-700 transition duration-300 transform hover:scale-[1.03]">
+                            Create an account
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Footer Link -->
+                <div class="text-center mt-8">
+                    <p class="text-white text-lg sm:text-xl">
+                        Already have an account?
+                        <a href="http://127.0.0.1:5500/web_music_spck/web_music_spck/login.html" class="text-[#0E9EEF] font-bold hover:underline transition duration-200">
+                            Log in here
+                        </a>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <table id="table-accounts" class="w-[100vw] bg-[#0E9EEF] table-auto text-[30px] text-center">
+            
+    </table>
+
+    <!-- The script file is referenced here -->
+    <script src="./index.js"></script>
+</body>
+
+</html>

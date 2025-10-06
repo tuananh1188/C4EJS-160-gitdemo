@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #content {
+            width: 1000px;
+            height: 1000px;
+            padding: 50px;
+        }
+
+        table {
+            border: 1px solid black;
+        }
+
+        td {
+            border: 1px solid black;
+            width: 300px;
+            height: 300px;
+            text-align: center;
+        }
+
+        td:hover {
+            background-color: aqua;
+        }
+
+        #btn {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 50px;
+        }
+
+        h1 {
+            font-size: 50px;
+            text-align: center;
+        }
+
+        #btn-batdau {
+            font-size: 50px;
+            border-radius: 10px;
+            background-color: rgb(0, 255, 136);
+            border: none;
+            padding: 10px 20px;
+        }
+
+        #btn-choilai {
+            font-size: 50px;
+            border-radius: 10px;
+            background-color: yellow;
+            border: none;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="content">
+        <p>Lượt người chơi:<span id="luotchoi"> x</span> </p>
+        <h1 id="h1-change">Bấm bắt đầu để chơi</h1>
+        <div id="table-body">
+            <table>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+        </div>
+        <div id="btn">
+            <button onclick="start()" id="btn-batdau">Bắt đầu</button>
+            <button onclick="replay()" id="btn-choilai">Chơi lại</button>
+        </div>
+    </div>
+    <script>
+        let arr = new Array(5);
+        let isPlayer1 = true;
+        let cellsWin = [];
+        //Hàm chơi lại
+        function replay() {
+            cellsWin = [];
+            for (let i = 0; i < arr.length; i++) {
+                arr[i] = new Array(3);
+                for (let j = 0; j < arr[i].length; j++) {
+                    arr[i][j] = "";
+                }
+            }
+            document.getElementById("h1-change").innerHTML = "Bấm bắt đầu để chơi";
+            display();
+        }
+        //Hàm bắt đầu
+        function start() {
+            for (let i = 0; i < arr.length; i++) {
+                arr[i] = new Array(3);
+                for (let j = 0; j < arr[i].length; j++) {
+                    arr[i][j] = "";
+                }
+            }
+            document.getElementById("h1-change").innerText = "Hãy chiến đấu hết mình";
+            display();
+        }
+        //Hàm hiện thị trò chơi ra màn hình
+        function display() {
+            let tableString = `<table>`;
+            for (let i = 0; i < 3; i++) {
+                tableString += `<tr>`;
+                for (let j = 0; j < 3; j++) {
+                    if(cellsWin.includes(`${i}-${j}`)){
+                        tableString += `<td style="background-color: aqua" onclick="play(${i},${j})">${arr[i][j]}</td>`;
+                    }else{
+                        tableString += `<td onclick="play(${i},${j})">${arr[i][j]}</td>`;
+                    }
+                }
+                tableString += `<tr>`;
+            }
+            tableString += `</table>`;
+            document.getElementById("table-body").innerHTML = tableString;
+        }
+        //Hàm chơi trò chơi
+        function play(i, j) {
+            if (isEmpty(i, j)) {
+                if (isPlayer1) {
+                    arr[i][j] = `<img src="./x.png">`;
+                    isPlayer1 = false;
+                    document.getElementById("luotchoi").innerText = " o";
+                    if (checkWin(`<img src="./x.png">`)) {
+                        document.getElementById("h1-change").innerHTML = "Người chơi X đã chiến thắng!<br>Bấm chơi lại để bắt đầu lại";
+                    }
+                } else {
+                    arr[i][j] = `<img src="./o.png">`;
+                    isPlayer1 = true;
+                    document.getElementById("luotchoi").innerText = " x";
+                    if (checkWin(`<img src="./o.png">`)) {
+                        document.getElementById("h1-change").innerHTML = "Người chơi O đã chiến thắng!<br>Bấm chơi lại để bắt đầu lại";
+                    }
+                }
+                display();
+            } else {
+                alert("Ô đánh rồi mời chọn ô khác");
+            }
+        }
+        //Hàm check ô đã đánh hay chưa
+        function isEmpty(i, j) {
+            return arr[i][j] === "";
+        }
+        //Hàm check bên nào thắng 
+        function checkWin(value) {
+            for (let i = 0; i < arr.length; i++) {
+                for (let j = 0; j < arr[i].length; j++) {
+                    let check_col = arr[i][j] === value && arr[i + 1][j] === value && arr[i + 2][j] === value;
+                    let check_row = arr[i][j] == value && arr[i][j + 1] === value && arr[i][j + 2] === value;
+                    if (check_col) {
+                        cellsWin.push(`${i}-${j}`);
+                        cellsWin.push(`${i + 1}-${j}`);
+                        cellsWin.push(`${i + 2}-${j}`);
+                        return true;
+                    }
+                    if (check_row) {
+                        cellsWin.push(`${i}-${j}`);
+                        cellsWin.push(`${i}-${j + 1}`);
+                        cellsWin.push(`${i}-${j + 2}`);
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+
+    </script>
+</body>
+
+</html>

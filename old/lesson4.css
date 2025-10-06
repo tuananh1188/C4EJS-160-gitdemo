@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin: 0;
+}
+.navbar{
+    height: 100px;
+    width: 100%;
+    background-color: orange;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+
+}
+.content-body{
+    width: 100vh;
+    height: calc(100vh-100px);
+}
+.logo{
+    width: 80px;
+    height: 80px;
+    background-color: blueviolet;
+
+}
+.menu-items{
+    width: 400px;
+    height: 80px;
+    background-color: red;
+}
+.search-wrapper{
+    width: 200px;
+    height: 80px;
+    background-color: yellow;
+}
+.container>.content-body>.left{
+    width: 70%;
+    height: 100%;
+    background-color: aqua;
+}
+.container>.content-body>.right{
+    width: 30%;
+    height: 100%;
+    background-color: blueviolet;
+}
