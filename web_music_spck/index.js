@@ -3,7 +3,7 @@
 let accounts = [
     {
         STT: 1,
-        username: "admin213",
+        username: "admin123",
         email: "admin123@gmail.com",
         password: "admin123@",
         phonenumber: "0989996456",
@@ -53,7 +53,7 @@ function render_table(){
     
 }
 
-//Kiểm tra dữ liệu đã tồn tại
+//Kiểm tra dữ liệu đã tồn tại dùng hàm some
 function isExist_name(username){
     return accounts.some(acc => acc.username.trim().toLowerCase() === username.trim().toLowerCase());
 }
@@ -74,12 +74,15 @@ function validate_data(){
    if(!usernameVal){
     error_name.innerHTML = "Tên đăng nhập không được để trống";
     isVal = false;
+    return;
    }else if(usernameVal.length < 8 || usernameVal.length > 16 || !/^[a-zA-Z0-9]+$/.test(usernameVal)){
     error_name.innerHTML = "Tên đăng nhập phải từ 8 đến 16 ký tự không chứa ký tự đặc biệt";
     isVal = false;
+    return;
    }else if(isExist_name(usernameVal)){
     error_name.innerHTML = "Tên đăng nhập đã tồn tại";
     isVal = false;
+    return;
    }else{
     error_name.innerHTML = "";
    }
@@ -88,9 +91,11 @@ function validate_data(){
    if(!emailVal){
     error_email.innerHTML = "Email không được để trống";
     isVal = false;
+    return;
    }else if(isExist_email(emailVal)){
     error_email.innerHTML = "Email đã tồn tại";
     isVal = false;
+    return;
    }else{
     error_email.innerHTML = "";
    }
@@ -99,9 +104,11 @@ function validate_data(){
    if(!passwordVal){
     error_password.innerHTML = "Mật khẩu không được để trống";
     isVal = false;
+    return;
    }else if(passwordVal.length < 8 || passwordVal.length > 16 || /^[a-zA-Z0-9]+$/.test(passwordVal)){
     error_password.innerHTML = "Mật khẩu phải từ 8 đến 16 ký tự có chứa ký tự đậc biệt";
     isVal = false;
+    return;
    }else{
     error_password.innerHTML = "";
    }
@@ -111,9 +118,11 @@ function validate_data(){
    if(!phonenumberVal){
     error_phonenumber.innerHTML = "Số điện thoại không được để trống";
     isVal = false;
+    return;
    }else if(isNaN(phonenumberVal)){
     error_phonenumber.innerHTML = "Số điện thoại phải là số";
     isVal = false;
+    return;
    }else{
     error_phonenumber.innerHTML ="";
    }
@@ -183,45 +192,42 @@ const error_passwordLogin = document.getElementById("error-passwordLogin");
 function form_login(){
     let usernameVal_login = username_login.value.trim();
     let passwordVal_login = password_login.value.trim();
-    let isVal_login = true;
+    let isValid = true;
+    
     //Kiểm tra nhập dữ liệu không được để trống
     if(!usernameVal_login){
-        error_nameLogin.innerHTML = "Tên đăng nhập không được để trống";
-        isVal_login = false;
-    }else if(!passwordVal_login){
-        error_passwordLogin.innerHTML = "Mật khẩu không được để trống"
-        isVal_login = false;
+        error_nameLogin.innerHTML = "Tên đăng nhập không được để trống!";
+        isValid = false;
+        return;
     }else{
         error_nameLogin.innerHTML ="";
+    }
+        
+    if(!passwordVal_login){
+        error_passwordLogin.innerHTML = "Mật khẩu không được để trống!";
+        isValid = false;
+        return;
+    }else{
         error_passwordLogin.innerHTML ="";
     }
+    //Kiểm tra tên đăng nhập và mật khẩu
+    let isSuccess = false;
     for (let i = 0; i < accounts.length; i++){
-    if(accounts[i].username.trim() === username_login.value.trim() && accounts[i].password.trim() === password_login.value.trim()){
-        alert("Tài khoản đăng nhập thành công");
-    }else {
-        error
+        if(accounts[i].username.trim() === usernameVal_login && accounts[i].password.trim() === passwordVal_login){
+            isSuccess = true;
+            break;
+        }
     }
+
+    if(isSuccess){
+        alert("Đăng nhập thành công!");
+    }else{
+        error_passwordLogin.innerHTML = "Tên đăng nhập hoặc mật khẩu không đúng!";
     }
 }
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    
 

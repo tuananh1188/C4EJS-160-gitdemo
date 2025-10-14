@@ -25,26 +25,23 @@
                 <h1 class="text-[#FFFFFF] text-[100px] whitespace-nowrap">Login To Continue</h1>
                 
                 <form class="flex flex-col gap-8 w-full items-center">
-                    
-                    <label for="username-login" class="sr-only">Username</label>
-                    <div>
+                    <div class="h-24]">
+                        <label for="username-login" class="sr-only">Username</label>
                         <input type="text" id="username-login" placeholder="Username"
                             class="text-[40px] text-[#FFFFFF] w-[50vh] min-w-[300px] h-[100px] bg-[#612C4F] rounded-[50px] pl-10 placeholder-white/70 focus:outline-none focus:ring-4 focus:ring-pink-500 transition duration-200">
-                        <em id="error-nameLogin" class="text-red-400 text-sm sm:text-base absolute bottom-1 left-8 block"></em>
+                        <em id="error-nameLogin" class="text-red-400 mt-2 text-sm sm:text-base left-8 block"></em>
                     </div>
-
-                    <label for="password-login" class="sr-only">Password</label>
-                    <div>
+                    <div class="h-24">
+                        <label for="password-login" class="sr-only">Password</label>
                         <input type="password" id="password-login" placeholder="Password"
                             class="text-[40px] text-[#FFFFFF] w-[50vh] min-w-[300px] h-[100px] bg-[#612C4F] rounded-[50px] pl-10 placeholder-white/70 focus:outline-none focus:ring-4 focus:ring-pink-500 transition duration-200">
-                        <em id="error-passwordLogin" class="text-red-400 text-sm sm:text-base absolute bottom-1 left-8 block"></em>    
-                            
+                        <em id="error-passwordLogin" class="text-red-400 mt-2 text-sm sm:text-base left-8 block"></em>           
                     </div>
                 </form>
 
                 <div class="flex w-[50vh] min-w-[300px] px-10 mt-10 justify-between items-center">
                     <a href="#" class="text-[40px] text-[#FFFFFF] hover:underline transition duration-200">Forgot password </a>
-                    <button class="px-[30px] py-[5px] bg-[#EE10B0] rounded-[25px] text-[40px] text-[#FFFFFF] hover:bg-pink-700 transition duration-200 shadow-xl">Login</button>
+                    <button class="px-[30px] py-[5px] bg-[#EE10B0] rounded-[25px] text-[40px] text-[#FFFFFF] hover:bg-pink-700 transition duration-200 shadow-xl" onclick="form_login()">Login</button>
                 </div>
                 
                 <div class="login-fast flex w-[50vh] min-w-[300px] justify-between px-10 mt-10">
